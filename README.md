@@ -127,9 +127,27 @@ Our rigorous evaluation definitively concludes that **the 2D Convolutional Neura
 While the BiLSTM approach proved an interesting sequential interpretation of images, it ultimately failed to capture the intrinsic visual features necessary to separate visually similar animal classes (Cat/Dog).
 
 ---
+### 🏆 Contributors
 
-## 🛠️ Requirements & How to Run
+<div align="center">
 
-### Installation
-```bash
-pip install numpy matplotlib tensorflow seaborn scikit-learn
+<h3>👤 Author</h3>
+
+<a href="https://github.com/iampiyushchouhan">
+  <img src="https://github.com/iampiyushchouhan.png" alt="Piyush's Profile" width="120" style="border-radius: 50%;"/>
+</a>
+
+<p><strong>Piyush Chouhan</strong></p>
+<h3>🆘 Need Help?</h3>
+
+<a href="https://github.com/iampiyushchouhan/CNN-vs-LSTM/issues">
+  <img src="https://img.shields.io/badge/GitHub-Issues-red?style=for-the-badge&logo=github" alt="GitHub Issues"/>
+</a>
+<a href="https://www.linkedin.com/in/iampiyushchouhan/">
+  <img src="https://img.shields.io/badge/LinkedIn-Profile-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn Profile"/>
+</a>
+
+<p></p>
+
+</div>
+
